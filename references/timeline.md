@@ -21,7 +21,7 @@ For visual review, use `ffmpeg -ss 60 -i animation.mp4 -vf "fps=1/2,scale=240:-2
 
 ## Plan fields
 
-See [the example manifest](example-plan.json). Paths are relative to the manifest by default. Use `sources.a` for the speaker and `sources.b` for the animation. Additional keys may point to rerecorded audio files. Start times are source seconds. The renderer rounds scene lengths to the nearest frame at 30 fps. Set caption and cue times relative to the new reel, beginning at the hook. Keep durations precisely on frame boundaries when constructing many scenes.
+See [the example manifest](example-plan.json). Paths are relative to the manifest by default. Use `sources.a` for the speaker and supply `sources.b` only when a scene shows B-roll. Both presets support a single narrated recording. Add optional [generated motion cues](../README.md#add-animation-to-a-single-video) to an individual reel. Additional keys may point to rerecorded audio files. Start times are source seconds. The renderer rounds scene lengths to the nearest frame at 30 fps. Set caption and cue times relative to the new reel, beginning at the hook. Keep durations precisely on frame boundaries when constructing many scenes.
 
 | Field | Use |
 |---|---|

@@ -29,6 +29,8 @@ Use SDR BT.709 inputs with synchronized audio and video start timestamps. Confor
 
 Word timing is required. Supply a reviewed transcript when accuracy matters or the model misses names and numbers. The CLI keeps `words.json` in source time. After an audio repair, the render re-transcribes the edited clean narration. Supply `--edited-words` for an approved transcript already on final-film time.
 
+For a single narrated recording, omit the animation filename in either command. A single-source film plan starts with an empty shot list. Add output-timed motion cues using the [single-video example](../README.md#add-animation-to-a-single-video). Paired plans keep their existing B-roll fields and defaults.
+
 ## Cloud or container
 
 The Dockerfile installs FFmpeg, fonts and the CPU transcriber. Keep the inputs and job directories mounted. Paths in the plan must resolve inside the container at render time.
