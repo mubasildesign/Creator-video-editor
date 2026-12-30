@@ -1,0 +1,36 @@
+{
+  "preset": "sahaa",
+  "sources": {
+    "a": "presenter.mp4",
+    "b": "animated-explainer.mp4"
+  },
+  "reels": [
+    {
+      "id": "01-how-babies-listen",
+      "scenes": [
+        {
+          "view": "hook", "duration": 2.3,
+          "lines": ["How do babies", "learn to listen?"],
+          "motifs": ["ear", "wave"],
+          "voice": {"start": 21.5}
+        },
+        {
+          "view": "a", "duration": 4.7, "a_start": 23.8,
+          "a_focus_9x16": 0.58,
+          "voice": {"start": 23.8}
+        },
+        {
+          "view": "b", "duration": 4.0, "b_start": 48.8,
+          "voice": {"start": 28.5}
+        }
+      ],
+      "captions": [
+        {"start": 0.13, "end": 2.2, "text": "How do babies learn to listen?"},
+        {"start": 2.4, "end": 4.43, "text": "They pick up familiar sounds."},
+        {"start": 4.6, "end": 6.83, "text": "That starts earlier than you think."},
+        {"start": 7.27, "end": 10.70, "text": "A familiar voice\ncan get their attention.", "emphasis": ["familiar voice"]}
+      ],
+      "cues": [{"at": 7.4, "kind": "paper", "pan": -0.12}]
+    }
+  ]
+}

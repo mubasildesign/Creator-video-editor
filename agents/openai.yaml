@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Video Editor"
+  short_description: "Edit long-form creator videos and social reels"
+  default_prompt: "Use $creator-video-editor to edit my footage into a full video and a set of standalone reels."

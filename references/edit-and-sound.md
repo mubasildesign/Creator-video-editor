@@ -1,0 +1,22 @@
+# Sahaa edit and sound bible
+
+## Editorial and visual choices
+
+- Open with the presenter’s VO already starting over a separate illustrated scene. Center a conversational hook in two or three readable lines, normally held 1.8–2.8 seconds depending on the voice. Use warm paper, a deep espresso title with a terracotta accent, a baby drawing, and two small topic icons. Use a soft settle or gentle drift. Create subject-specific graphics from the episode context. A quiet background motion is enough.
+- Develop one meaningful idea per reel. Start on a spoken sentence that lands without the long video’s setup. Use accurate wording from the source. End after the takeaway has landed. Preserve context for research claims, quotations, numbers and caveats. Use the previous disclaimer only if the new project calls for it and the approved wording applies.
+- Use A-roll for personal delivery and B-roll for diagrams, statistics and visible jump cuts. When muting B-roll, keep the current A-roll narration running. Enter on meaningful motion, hold until the key artwork reads, and leave before dead animation or empty frames. Use a short, purposefully timed cut or dissolve. Avoid one-second illustration flashes and empty animation plates during a thought. Use split screen selectively when the speaker and illustration are both useful, with side by side in landscape and stacked in portrait.
+- Reframe every portrait shot. Put the face where the eye naturally lands, reserving caption space. Keep B-roll labels, citations and diagrams intact. Use contain with a warm paper surround when a crop would hide information. Respect a larger portrait right and bottom margin for social UI. Check the actual encode.
+- Caption the spoken audio with short, comfortably timed lines, high contrast, and restrained warm emphasis. Use a dark rounded rail such as the V2 references. Keep titles and names together, including “Dr. Seuss.” Format quantities accurately. Let the final word breathe before the next card. Avoid captions across important diagrams or faces.
+- The ending is the bundled Sahaa logo-only reveal. Use the matching ratio, approximately 3.8 seconds, with no tagline or underline. Let the notes resolve over the logo. A short hold is part of the reveal. Skip extra CTA graphics unless requested.
+
+## Audio baseline
+
+The final target is **Music and SFX V2**, which raised the music and effects around 8 dB during speech compared with V1. Use the provided Kistol piano file at the V2 balance, or a compatible cleared instrumental when requested. Favor a warm, unobtrusive bed with motion that can still be heard under the voice. Center the narration, preserve intelligibility and bring the bed up modestly between phrases. Duck gently in phrases, approximately 4.5 dB at full activity, with short lookahead and smooth recovery. Build the level and EQ around dialogue, especially where the V2 mix has the bed clearly present on small speakers.
+
+Time effects to visible events. Use paper flicks for graphics, rounded taps for label or stat landings, small rising and falling pitches for illustrated curves, soft bubbles for speech practice, and a gentle three-note logo sound. Keep effects sparse, with roughly one cue per meaningful adjacent animation beat. Leave speech gaps where possible. Audition for intelligibility on ordinary speakers. For reference, final V2 measured roughly −12 to −13 LUFS integrated and −1.3 to −2.1 dBTP on the original eight exports. Use those as the sample’s operating range, adjusting for source material. Verify true peak before delivery.
+
+For a pickup, match local EQ, loudness and room tone against neighboring lines and use short fades at natural boundaries. Cover lip-sync mismatches with related animation. Replace captions only where spoken wording changes. For multi-source pickups with different pacing, split the timeline around the corrected sentence, preserving narration and visuals elsewhere. The final reference series corrected Reel 2 to “twice a day” and Reel 7 to “770 fewer words.” Those phrases are examples, never content defaults for unrelated edits.
+
+## Visual and audio examples
+
+The two bundled reference videos are viewing copies of final V2 Reel 8, “Raspberries are speech practice.” Compare the opening, the animation moments near 0:07 and 0:11–0:13, the animation cue near 0:28.5, and the logo from 0:34.9. Transfer the editing choices and relative audio levels. Time new effects to new scenes. The rendered reference is a style and mix target, and can be inspected without dependencies.

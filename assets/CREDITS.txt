@@ -1,0 +1,8 @@
+Background music
+Forget Me Not in F Major by Kistol
+https://opengameart.org/content/forget-me-not
+CC0 1.0 Universal public domain dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Sahaa primary logo and logo animation use the user-supplied Sahaa brand artwork.
+The musical effect cues are synthesized by the renderer.
